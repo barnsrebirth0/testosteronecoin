@@ -11,7 +11,7 @@
 <meta property="og:image" content="assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#000000">
-<link rel="icon" href="assets/icon-64.png">
+<link rel="icon" href="assets/icon-64.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400..800&display=swap" rel="stylesheet">
@@ -85,7 +85,7 @@
   #skip { position: fixed; right: 16px; bottom: 16px; z-index: 45; }
 </style>
 <div id="intro" aria-hidden="true">
-  <button id="gate" type="button"><img class="gc" src="assets/icon-512.png" alt=""><span class="g1">are you high testosterone?</span><span class="g2">tap to enter</span></button>
+  <button id="gate" type="button"><img class="gc" src="assets/icon-512.png?v=2" alt=""><span class="g1">are you high testosterone?</span><span class="g2">tap to enter</span></button>
   <div id="vid"><div class="vbg"></div><video id="introVid" src="assets/intro.mp4?v=2" poster="assets/intro-poster.jpg" playsinline preload="auto"></video></div>
   <div id="cut"><div class="bgf" id="cutBg"></div><img id="cutImg" alt=""><div class="glow">TESTOSTERONE</div></div>
   <div id="slam"></div>
@@ -170,7 +170,7 @@
   $("brandT").textContent = "$" + T;
 
   /* ---------- the chad ---------- */
-  $("brandChad").innerHTML = '<img src="assets/icon-192.png" alt="">';
+  $("brandChad").innerHTML = '<img src="assets/icon-192.png?v=2" alt="">';
   const PICS = ["stand", "shower", "bench", "minus80", "throne", "laser", "bench2", "chair"];
   function skitHTML(k, x = 0, y = 0, r = 0) { return `<div class="skit" style="--x:${x}px;--y:${y}px;--r:${r}deg"><img src="assets/chad-${k}.jpg" alt=""></div>`; }
   ["stand", "shower", "bench", "throne", "minus80", "laser", "bench2", "chair"].forEach((k) => { const i = new Image(); i.src = `assets/chad-${k}.jpg`; }); { const i = new Image(); i.src = "assets/chad-crew.jpg"; }
